@@ -1,4 +1,4 @@
-The PureVoice TS Client Plugin will listen on the local computer (127.0.0.1) on Port 4321 for UDP Packets to control its status.
+The PureVoice TS Client Plugin will listen on the local computer (127.0.0.1) on Port 4329 for UDP Packets to control its status.
 
 The "PUREVOICE" Packet is used to establish the connection to the PureVoice Server. It is also used as a heartbeat. The PureVoice TS Client Plugin expects a PUREVOICE-Packet at least every 10 seconds. Else it will assume the connection is broken (e.g. the game crashed) and disconnect from the server.
 
