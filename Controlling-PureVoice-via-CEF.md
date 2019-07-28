@@ -6,7 +6,7 @@ http://127.0.0.1:4329/CONNECT?SERVER=<serverip>&PORT=<serverport>&SECRET=<secret
 ```
 
 serverip = IPv4 of the PureVoice Server(**NOT THE TEAMSPEAKSERVER**). This is usually the same IP as your gameserver  
-serverport = The port the PureVoice-Server will listen on  
+serverport = The port the PureVoice-Server  
 secret = Your defined secret for the PureVoice-Server  
 clientguid = the client-identifier for the user connecting  
 version = required plugin verson (optional) 
