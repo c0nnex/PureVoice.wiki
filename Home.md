@@ -18,5 +18,5 @@ A secret (password) you define, to secure the connection between PureVoice Serve
 An identifier to identify a user uniquely to the PureVoice Server. This is the main key how the PureVoice Server knows what client is talking to him. This can be anything the Game-Server knows about. E.g the social club name
 
 ## Limitations
-Due to TS3-Api limitations, PueVoice can handle a max of 32765 concurrent users. 
+Due to TS3-Api limitations, PureVoice can handle a max of 32765 concurrent users. 
 PureVoice has been tested sucessfully with up to 400 concurrent users.
