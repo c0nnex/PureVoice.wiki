@@ -1,3 +1,3 @@
 Generally the flow looks like this:
 
-![](Doc/PureVoice-general.png)
+![](https://github.com/c0nnex/PureVoice/blob/master/Doc/PureVoice-general.png)
